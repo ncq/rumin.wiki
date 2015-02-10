@@ -14,9 +14,9 @@
 | ctrl-d | delete character at cursor | カーソル位置の文字を削除する |
 | ctrl-space | set mark | マークをつける |
 | ctrl-x ctrl-e | evaluate buffer as mruby program | バッファをmrubyのプログラムとして評価する |
-| ctrl-x ctrl-r | insert result of evaluate buffer as mruby program | バッファをmrubyのプログラムとして評価し、結果をテキストに追加する |
-| ctrl-x ctrl-l | insert result of evaluate line as mruby program | 現在の行をmrubyのプログラムとして評価し、結果をテキストに追加する |
-| ctrl-x ctrl-i | insert result of evaluate region as mruby program | 選択範囲をmrubyのプログラムとして評価し、結果をテキストに追加する |
+| ctrl-x ctrl-r | evaluate buffer as mruby program and insert result | バッファをmrubyのプログラムとして評価し、結果をテキストに追加する |
+| ctrl-x ctrl-l | evaluate line as mruby program and insert result | 現在の行をmrubyのプログラムとして評価し、結果をテキストに追加する |
+| ctrl-x ctrl-i | evaluate region as mruby program and insert result | 選択範囲をmrubyのプログラムとして評価し、結果をテキストに追加する |
 | ctrl-x ctrl-f | open file | ファイルを開く |
 | ctrl-x ctrl-s | save file | ファイルを保存する |
 | ctrl-w ctrl-n | forward search using new pattern | 検索条件を入力して、カーソルより後ろの文字を検索する |
